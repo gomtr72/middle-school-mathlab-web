@@ -1,8 +1,8 @@
 // 한 번 연 화면을 인터넷 없이도 다시 열게 한다. 학생의 답이나 기록은 여기에 저장하지 않는다.
 // 아래 세 값은 빌드할 때 vite.config.ts가 채운다.
-const BUILD = "1ff44b999c"
-const SHELL = ["favicon.svg","assets/index-mMrGDSds.js","assets/index-DxyhnXFb.css"] // 첫 화면에 필요한 파일
-const ASSETS = ["assets/Stepper-ChIZzmI6.js","assets/averages-a446xMCB.js","assets/choicePredict-BoTZHKv0.js","assets/constructions-Bt8RO1xb.js","assets/coordinate-graphs-CkjMyWij.js","assets/drawing-BakZ9txH.js","assets/expressions-BSJ7CqiK.js","assets/index-DxyhnXFb.css","assets/index-mMrGDSds.js","assets/integers-DmJ3GbB5.js","assets/linear-equations-yRLDUDpN.js","assets/linear-function-DR7PY8IY.js","assets/missions-DPGNRh-3.js","assets/pi-BqL6VePN.js","assets/plane-figures-B4tUKNqc.js","assets/predict-B618ebKq.js","assets/prime-factorization-BlzWou94.js","assets/probability-DOsSfz5b.js","assets/quadratic-functions-BZrV7UBf.js","assets/repeating-decimals-RRodf8Gi.js","assets/solid-figures-BvcOFoa8.js","assets/stages-BoEFLwxG.js","assets/triangles-quadrilaterals-eQEwkmbL.js"] // 단원별 파일까지 포함한 전체 목록
+const BUILD = "e141e12194"
+const SHELL = ["favicon.svg","assets/index-DZXxONKP.js","assets/index-CJZy1wKJ.css"] // 첫 화면에 필요한 파일
+const ASSETS = ["assets/Stepper-CYixm0Jg.js","assets/averages-DX-nNsyz.js","assets/choicePredict-BzlZGRkT.js","assets/constructions-CtLtf8E4.js","assets/coordinate-graphs-Csmg-Fj8.js","assets/drawing-BfEmXDXw.js","assets/exponent-laws-F0m5u2rK.js","assets/expressions-DCZWV345.js","assets/index-CJZy1wKJ.css","assets/index-DZXxONKP.js","assets/integers-lJy0Y9dD.js","assets/linear-equations-CUtybxb5.js","assets/linear-function-LKKzsO2Q.js","assets/missions-BT3JeB-u.js","assets/pi-BqL6VePN.js","assets/plane-figures-DXwsb-fL.js","assets/predict-Dmppdd8X.js","assets/prime-factorization-Dv0kH14l.js","assets/probability-B32G0NZM.js","assets/quadratic-functions-CH3dOMVA.js","assets/repeating-decimals-DtXJx8I7.js","assets/solid-figures-D8aCB6zp.js","assets/stages-iQGt1oad.js","assets/triangles-quadrilaterals-CmVXye0a.js"] // 단원별 파일까지 포함한 전체 목록
 
 const PREFIX = 'mathlab-'
 const CACHE = PREFIX + BUILD
