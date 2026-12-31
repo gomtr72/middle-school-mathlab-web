@@ -1,8 +1,8 @@
 // 한 번 연 화면을 인터넷 없이도 다시 열게 한다. 학생의 답이나 기록은 여기에 저장하지 않는다.
 // 아래 세 값은 빌드할 때 vite.config.ts가 채운다.
-const BUILD = "21801494dc"
-const SHELL = ["favicon.svg","assets/index-CDyZGual.js","assets/index-Cj2FZR9i.css"] // 첫 화면에 필요한 파일
-const ASSETS = ["assets/Stepper-B3Z0ObjM.js","assets/averages-CBiSWM5W.js","assets/choicePredict-Bag7TaE_.js","assets/constructions-DyI3K9cV.js","assets/coordinate-graphs-CcLvoh5m.js","assets/drawing-Dcgz08Mu.js","assets/exponent-laws-CB-GYlNL.js","assets/expressions-DDFWKd4n.js","assets/index-CDyZGual.js","assets/index-Cj2FZR9i.css","assets/inequalities-BU2Vq23P.js","assets/integers-BLDNlYUx.js","assets/linear-equations-DFjWnSn8.js","assets/linear-function-DYRAUhcI.js","assets/missions-BGHfnI1A.js","assets/pi-BqL6VePN.js","assets/plane-figures-5wozVGIc.js","assets/predict-D0_dVurx.js","assets/prime-factorization-92Y67_I7.js","assets/probability-DWtLR7UM.js","assets/quadratic-functions-DEoVs-Rm.js","assets/repeating-decimals-COxALB1A.js","assets/solid-figures-BNkLID-s.js","assets/stages-BancROL2.js","assets/triangles-quadrilaterals-HaSkl5LI.js"] // 단원별 파일까지 포함한 전체 목록
+const BUILD = "21ffb1e7b5"
+const SHELL = ["favicon.svg","assets/index-BSDvXdwn.js","assets/index-CbLBsUlO.css"] // 첫 화면에 필요한 파일
+const ASSETS = ["assets/Stepper-DSpNwsRG.js","assets/averages-CDqvzPks.js","assets/choicePredict-B8ZVTI_X.js","assets/constructions-BGV4OPDm.js","assets/coordinate-graphs-GxOuKUX0.js","assets/drawing-B2KMQcm6.js","assets/exponent-laws-DDcH8Dt2.js","assets/expressions-eXzmxcxh.js","assets/index-BSDvXdwn.js","assets/index-CbLBsUlO.css","assets/inequalities-CrwZjazS.js","assets/integers-DqSPX1bq.js","assets/linear-equations-BSrlJJXZ.js","assets/linear-function-BnCl5_dk.js","assets/missions-D11uEw3v.js","assets/pi-BqL6VePN.js","assets/plane-figures-B1gjmVY7.js","assets/predict-CYddfT86.js","assets/prime-factorization-DXqKee9g.js","assets/probability-CuGCgTjg.js","assets/quadratic-functions-Ce48b4El.js","assets/repeating-decimals-DCAl0WOm.js","assets/simultaneous-equations-WDOcrklN.js","assets/solid-figures-9YjscRZS.js","assets/stages-DIMV1CPM.js","assets/triangles-quadrilaterals-CyGt4MMa.js"] // 단원별 파일까지 포함한 전체 목록
 
 const PREFIX = 'mathlab-'
 const CACHE = PREFIX + BUILD
