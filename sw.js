@@ -1,8 +1,8 @@
 // 한 번 연 화면을 인터넷 없이도 다시 열게 한다. 학생의 답이나 기록은 여기에 저장하지 않는다.
 // 아래 세 값은 빌드할 때 vite.config.ts가 채운다.
-const BUILD = "735d1dc0d5"
-const SHELL = ["favicon.svg","assets/index-D8EWM_qo.js","assets/index-D-xY1_Zj.css"] // 첫 화면에 필요한 파일
-const ASSETS = ["assets/Stepper-C8U_0ncB.js","assets/choicePredict-C1VYPaBC.js","assets/constructions-DhYloSk1.js","assets/coordinate-graphs-CuqPcj_s.js","assets/drawing-B0qAVF1V.js","assets/expressions-iE-gHG4r.js","assets/index-D-xY1_Zj.css","assets/index-D8EWM_qo.js","assets/integers-IkEtiyTE.js","assets/linear-equations-CPtE0seH.js","assets/linear-function-IOa1RZDx.js","assets/missions-ChdhtgVK.js","assets/pi-BqL6VePN.js","assets/plane-figures-CC5oth5y.js","assets/predict-DJTqGiZ_.js","assets/prime-factorization-CR8kO8v_.js","assets/probability-C9dyKNni.js","assets/quadratic-functions-CqcJ-K-0.js","assets/solid-figures-DOChHZqJ.js","assets/stages-he6v5o4y.js","assets/triangles-quadrilaterals-BOGhRooU.js"] // 단원별 파일까지 포함한 전체 목록
+const BUILD = "aa56aa9f90"
+const SHELL = ["favicon.svg","assets/index-Dwuv837D.js","assets/index-BAN8-8nr.css"] // 첫 화면에 필요한 파일
+const ASSETS = ["assets/Stepper-CaSVAbUu.js","assets/averages-FugLH6m7.js","assets/choicePredict-C0GYnvUz.js","assets/constructions-8nv_MJS8.js","assets/coordinate-graphs-BnvuO0Nn.js","assets/drawing-DNBiCZWb.js","assets/expressions-epafe3sD.js","assets/index-BAN8-8nr.css","assets/index-Dwuv837D.js","assets/integers-CsD5A3xm.js","assets/linear-equations-B9fSF6Ft.js","assets/linear-function-BlrEXk9K.js","assets/missions-Bo0S6wpT.js","assets/pi-BqL6VePN.js","assets/plane-figures-DyfsIjCJ.js","assets/predict-CFc1BuLa.js","assets/prime-factorization-DVPva_l_.js","assets/probability-gv-gUzga.js","assets/quadratic-functions-C4qOi_kQ.js","assets/solid-figures-BIR3gQxA.js","assets/stages-Dlk1H_9l.js","assets/triangles-quadrilaterals-D8iFkhvD.js"] // 단원별 파일까지 포함한 전체 목록
 
 const PREFIX = 'mathlab-'
 const CACHE = PREFIX + BUILD
