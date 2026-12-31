@@ -1,8 +1,8 @@
 // 한 번 연 화면을 인터넷 없이도 다시 열게 한다. 학생의 답이나 기록은 여기에 저장하지 않는다.
 // 아래 세 값은 빌드할 때 vite.config.ts가 채운다.
-const BUILD = "205e8a7aeb"
-const SHELL = ["favicon.svg","assets/index-DM8GhRfC.js","assets/index-DmoKYV5t.css"] // 첫 화면에 필요한 파일
-const ASSETS = ["assets/Stepper-MdcWGImQ.js","assets/choicePredict-Ca-xaTuC.js","assets/coordinate-graphs-BCAi2Qi8.js","assets/expressions-CDFC4VYo.js","assets/index-DM8GhRfC.js","assets/index-DmoKYV5t.css","assets/integers-Bp1lzN-Y.js","assets/linear-equations-Dh3CEZWl.js","assets/linear-function-BmMHWLo1.js","assets/missions-BE7U8SiJ.js","assets/predict-V5xidoTl.js","assets/prime-factorization-BMz0PJTh.js","assets/probability-DeDNTW2g.js","assets/quadratic-functions-BWLjxuh4.js","assets/stages-3tWctAND.js","assets/triangles-quadrilaterals-DvaSw-Br.js"] // 단원별 파일까지 포함한 전체 목록
+const BUILD = "470f867560"
+const SHELL = ["favicon.svg","assets/index-BbPp1VIK.js","assets/index-DmoKYV5t.css"] // 첫 화면에 필요한 파일
+const ASSETS = ["assets/Stepper-F_toIi06.js","assets/choicePredict-yhaiPMvS.js","assets/coordinate-graphs-BavDVS8_.js","assets/expressions-BTCiE2j6.js","assets/index-BbPp1VIK.js","assets/index-DmoKYV5t.css","assets/integers-BkEP7u4F.js","assets/linear-equations-DnxOiXks.js","assets/linear-function-CpDUXUis.js","assets/missions-D7NWb3OH.js","assets/predict-Bol1suk-.js","assets/prime-factorization-BbZQC9qD.js","assets/probability-CiBnTAMO.js","assets/quadratic-functions-DgztEeTD.js","assets/stages-_EC5QpVe.js","assets/triangles-quadrilaterals-CJPuv6DH.js"] // 단원별 파일까지 포함한 전체 목록
 
 const PREFIX = 'mathlab-'
 const CACHE = PREFIX + BUILD
