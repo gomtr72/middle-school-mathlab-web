@@ -1,0 +1,1 @@
+var e=(e,t=1)=>{let[n,r]=[e,t];for(;r;)[n,r]=[r,n%r];return{num:e/n,den:t/n}},t=({num:e,den:t},n)=>t===1&&e===n,n=({num:e,den:t},n)=>t===1?[`${e===1?``:e}π ${n}`]:[{num:e,den:t},`π ${n}`];export{n,e as r,t};
