@@ -1,0 +1,1 @@
+var e=e=>Math.floor(Math.sqrt(e)),t=t=>e(t)**2===t;function n(t){for(let n=e(t);n>1;n--)if(t%(n*n)===0)return{times:n,left:t/(n*n)};return{times:1,left:t}}export{t as n,n as r,e as t};
