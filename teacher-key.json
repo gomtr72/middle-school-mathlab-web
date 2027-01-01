@@ -1,0 +1,12 @@
+{
+  "publicKey": {
+    "x": "CNrQq0GgNV7Oa-z3FumaCbI0tMwLeUCHHN44j0EA8Z0",
+    "y": "YwvH-i_DBQuzjPJn4kEgU9O7quJ0_oeiSlyELVDHaps"
+  },
+  "locked": {
+    "iterations": 2000000,
+    "salt": "/dnjYXv3mk8QCTsZ36Hckg==",
+    "iv": "3XyGN01K8MttkVmm",
+    "data": "cmwzFDXa9vvjI49O19wcyNaf+35kAmJuencIXDIVVlck6EbiXhwwRfL5P4+z1QRt6uWTRiXZnpYLPwPvRdiZXNRhvGwz2EkwENg2Oukm/l6zbmOb+/b0LVvHKk7vZ7SFRfHxtjciulHDH5NtZtfMgk2qEboFQhrXWBQCbvqjNKffyKT4EAmesqyrxS5A9YbMwlg+rjc/TNj28piOn63mS/BIpfRYoUCMlEQ3bSJRb2jnwL98yswmbqfhRZ7fOlGHhsKYHWXCfbE="
+  }
+}
